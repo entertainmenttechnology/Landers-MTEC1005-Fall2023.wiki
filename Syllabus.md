@@ -108,7 +108,7 @@ The schedule and content are subject to change as needed.
 *	In-depth look at resistors
 *	Working with analog input: potentiometers and LDRs
 *	Reading serial data
-##T 10/10: NO CLASS - TUESDAY FOLLOWS MONDAY SCHEDULE
+## T 10/10: NO CLASS - TUESDAY FOLLOWS MONDAY SCHEDULE
 ## SESSION 7: T 10/17: MAKING NOISE -- ANALOG OUTPUT WITH PIEZO
 *	PWM revisited for frequency modulation
 ## SESSION 8: T 10/24: MAKING MOVEMENT PART 1
