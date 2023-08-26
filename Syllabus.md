@@ -114,17 +114,16 @@ The schedule and content are subject to change as needed.
 ## SESSION 8: T 10/24: MAKING MOVEMENT PART 1
 *	Working with servos
 *	Working with Arduino libraries
-## SESSION 9: T 10/24: MAKING MOVEMENT PART 2
+## SESSION 9: T 10/31: MAKING MOVEMENT PART 2
 *	Working with servos continued
 *	Special topics by request
-## SESSION 10: T 10/31: ELECTRONICS PRIMER PART 2
+## SESSION 10: T 11/07: ELECTRONICS PRIMER PART 2
 *	Using a multimeter
 *	Revisiting Ohm's Law
 *	Circuits in series and parallel
-## SESSION 11: T 11/07: WORK ON FINAL PROJECTS: Brainstorming + Ideation
-## SESSION 12: T 11/14: WORK ON FINAL PROJECTS: System Prototyping
-## SESSION 13: T 11/21: WORK ON FINAL PROJECTS: Soldering Demonstration + Lo-fi Fabrication
-## SESSION 14: T 11/28: WORK ON FINAL PROJECTS: Playtesting + Iteration
-## SESSION 15: T 12/05: FINAL PROJECT PRESENTATIONS
+## SESSION 11: T 11/14: WORK ON FINAL PROJECTS: Brainstorming + Ideation
+## SESSION 12: T 11/21: WORK ON FINAL PROJECTS: System Prototyping
+## SESSION 13: T 11/28: WORK ON FINAL PROJECTS: Soldering Demonstration + Lo-fi Fabrication
+## SESSION 14: T 12/05: WORK ON FINAL PROJECTS: Playtesting + Iteration
 ## T 12/12: NO CLASSES - READING DAY
-## SESSION 16: T 12/19: FINAL PROJECT PRESENTATIONS
+## SESSION 15: T 12/19: FINAL PROJECT PRESENTATIONS
