@@ -6,9 +6,9 @@ Emerging Media Technologies (MTEC) | Department of Entertainment Technology | Ne
 **Modality:** Fully In-Person  
 **Professor:** Sean M. Landers  
 **Course site:** https://github.com/entertainmenttechnology/Landers-MTEC1005-Fall2023  
-**Slack:** https://mtec1005-fa2023.slack.com/ [(CLICK HERE TO JOIN)](https://join.slack.com/t/mtec1005-fa2023/shared_invite/zt-21thfmzqu-aCrEdN_5wlIMjxBldE_dQg)
+**Slack:** https://mtec1005-fa2023.slack.com/ [(CLICK HERE TO JOIN)](https://join.slack.com/t/mtec1005-fa2023/shared_invite/zt-21thfmzqu-aCrEdN_5wlIMjxBldE_dQg)  
 **Email:** [SLanders@citytech.cuny.edu](mailto:SLanders@citytech.cuny.edu) 
-**Office hours:** by appointment
+**Office hours:** by appointment  
 **Sign up for office hour time slots through the Calendly link:** https://calendly.com/slanders-citytech  
 ## COURSE DESCRIPTION
 This one-credit course introduces students to the field of Physical Computing while building foundational skills for courses in the Physical Computing concentration. We will focus on electronics and circuit fundamentals, analog vs digital voltage control, prototyping techniques, and a basic introduction to the Arduino microcontroller.  
