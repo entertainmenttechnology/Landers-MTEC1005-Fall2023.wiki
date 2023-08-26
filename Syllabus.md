@@ -4,10 +4,14 @@ Emerging Media Technologies (MTEC) | Department of Entertainment Technology | Ne
 **When:** Tuesday 10:00 AM - 12:30 PM  
 **Location:** On-Campus in Voorhees V-225  
 **Modality:** Fully In-Person  
+
+##INSTRUCTOR INFORMATION
 **Professor:** Sean M. Landers  
 **Course site:** https://github.com/entertainmenttechnology/Landers-MTEC1005-Fall2023  
 **Slack:** https://mtec1005-fa2023.slack.com/ [(CLICK HERE TO JOIN)](https://join.slack.com/t/mtec1005-fa2023/shared_invite/zt-21thfmzqu-aCrEdN_5wlIMjxBldE_dQg)  
+
 **Email:** [SLanders@citytech.cuny.edu](mailto:SLanders@citytech.cuny.edu) 
+
 **Office hours:** by appointment  
 **Sign up for office hour time slots through the Calendly link:** https://calendly.com/slanders-citytech  
 ## COURSE DESCRIPTION
