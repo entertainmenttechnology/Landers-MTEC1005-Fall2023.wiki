@@ -2,5 +2,5 @@
 [Session 01 - Hello World (08/29/2023)](https://drive.google.com/file/d/1KgZV2bB1tR6WKMSDXay8gAfdlFVY2V98/view?usp=sharing)  
 [Session 02 - An Electronics Primer, Part 1 (09/05/2023)](https://drive.google.com/file/d/1xEBafStKduygG0rpTARCNcwBY-k2E7kE/view?usp=sharing)  
 [Session 03 - Making Light (09/12/2023)](https://drive.google.com/file/d/1_nhtJXE7umve1OXu34fOsspE_7trKekk/view?usp=sharing)  
-[Session 04 - Sensors and Switches (09/19/2023)](https://drive.google.com/file/d/17wdGZ8KslK0GcPLwJv-h3F-TqIRVfqCl/view?usp=sharing) 
+[Session 04 - Sensors and Switches (09/19/2023)](https://drive.google.com/file/d/17wdGZ8KslK0GcPLwJv-h3F-TqIRVfqCl/view?usp=sharing)  
 [Session 05 - Analog Outputs / PWM (09/27/2023)](https://drive.google.com/file/d/1-PEXlYldgrnAf2CyAraNb0mfzFNiNfJJ/view?usp=sharing)  
