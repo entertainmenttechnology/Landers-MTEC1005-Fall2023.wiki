@@ -4,3 +4,4 @@
 [Session 03 - Making Light (09/12/2023)](https://drive.google.com/file/d/1_nhtJXE7umve1OXu34fOsspE_7trKekk/view?usp=sharing)  
 [Session 04 - Sensors and Switches (09/19/2023)](https://drive.google.com/file/d/17wdGZ8KslK0GcPLwJv-h3F-TqIRVfqCl/view?usp=sharing)  
 [Session 05 - Analog Outputs / PWM (09/27/2023)](https://drive.google.com/file/d/1-PEXlYldgrnAf2CyAraNb0mfzFNiNfJJ/view?usp=sharing)  
+[Session 06 - Analog Inputs / Variable Resistors (10/03/2023)](https://drive.google.com/file/d/1cSJNURWUORCC5jlFGgryK5whzqCoO1P_/view?usp=sharing)  
