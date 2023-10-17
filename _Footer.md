@@ -5,3 +5,4 @@
 [Session 04 - Sensors and Switches (09/19/2023)](https://drive.google.com/file/d/17wdGZ8KslK0GcPLwJv-h3F-TqIRVfqCl/view?usp=sharing)  
 [Session 05 - Analog Outputs / PWM (09/27/2023)](https://drive.google.com/file/d/1-PEXlYldgrnAf2CyAraNb0mfzFNiNfJJ/view?usp=sharing)  
 [Session 06 - Analog Inputs / Variable Resistors (10/03/2023)](https://drive.google.com/file/d/1cSJNURWUORCC5jlFGgryK5whzqCoO1P_/view?usp=sharing)  
+[Session 07 - Analog Outputs / Piezo (10/17/2023)](https://drive.google.com/file/d/1Elc6pkyqBEwf5_4-fhwmvI36lz-JLFh2/view?usp=sharing)  
