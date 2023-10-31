@@ -8,3 +8,5 @@
 [Session 07 - Analog Outputs / Piezo (10/17/2023)](https://drive.google.com/file/d/1Elc6pkyqBEwf5_4-fhwmvI36lz-JLFh2/view?usp=sharing)  
 [Session 08 - Making Things Move / Servo Motor Control (10/24/2023)](https://drive.google.com/file/d/1lu3nnlx_FCyKMHKsljk8c1P_vvJGk6JM/view?usp=sharing)  
 [Session 09 - Further Adventures in Remote Control (10/31/2023)](https://drive.google.com/file/d/1oCuaj0jL8Xohvmd7XAVp54cSwa_ZSH7f/view?usp=sharing)  
+
+### **Final Project**: [Prototyping a physical computing inter-face](https://drive.google.com/file/d/1uOzVYgagMCsdHhSFHI_xQ9b-nWejv4P2/view?usp=drive_link)  
