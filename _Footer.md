@@ -9,5 +9,6 @@
 [Session 08 - Making Things Move / Servo Motor Control (10/24/2023)](https://drive.google.com/file/d/1lu3nnlx_FCyKMHKsljk8c1P_vvJGk6JM/view?usp=sharing)  
 [Session 09 - Further Adventures in Remote Control (10/31/2023)](https://drive.google.com/file/d/1oCuaj0jL8Xohvmd7XAVp54cSwa_ZSH7f/view?usp=sharing)  
 [Session 10 - An Electronics Primer, Part 2 (11/07/2023)](https://drive.google.com/file/d/1l_65_8C-Xu_IGN8rxjTJxxexC3oU4aAI/view?usp=sharing)  
+[Session 11 - Towards the Final Project (11/14/2023)](https://drive.google.com/file/d/1l2GKWSnW9CEuWYqqw5Gmi3FDJ8vFgUF6/view?usp=sharing)  
 
 ### **Final Project**: [Prototyping a physical computing inter-face](https://drive.google.com/file/d/1uOzVYgagMCsdHhSFHI_xQ9b-nWejv4P2/view?usp=drive_link)  
